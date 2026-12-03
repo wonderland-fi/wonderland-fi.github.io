@@ -26,6 +26,20 @@
     <meta property="og:url" content="https://wonderland-fi.github.io/" />
     <meta name="twitter:card" content="summary_large_image" />
     <style>
+      .header-desktop {
+        display: none;
+      }
+
+      @media screen and (max-width: 600px) {
+        .header-mobile {
+          display: none;
+        }
+        .header-desktop {
+          display: block;
+        }
+      }
+    </style>
+    <style>
       :root {
         --bg: #080d1b;
         --panel: #101a31;
@@ -357,6 +371,30 @@
     </style>
   </head>
   <body>
+    <section
+      data-bs-version="5.1"
+      class="image03 cid-vArTUp2VbO"
+      id="image04-0"
+    >
+      <div class="image-block m-auto">
+        <a href="https://wonderlandtime1.hpage.com"
+          ><div>
+            <img
+              src="/wonderlandtimes-Desktop.png"
+              class="header-mobile"
+              alt="Wonderland Time"
+              style="width: 100%"
+            />
+            <img
+              src="/wonderlandtimes-Mobile.png"
+              class="header-desktop"
+              alt="Wonderland Time"
+              style="width: 100%"
+            />
+          </div>
+        </a>
+      </div>
+    </section>
     <header>
       <div class="wrap nav">
         <a class="brand" href="#top"
